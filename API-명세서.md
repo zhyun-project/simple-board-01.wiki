@@ -182,7 +182,7 @@ curl -X POST 'http://localhost/article'
 #### Response Header
 
 ```bash
-HTTP/1.1 201 OK
+HTTP/1.1 201 Created
 Location: http://localhost:8080/articles/{id}
 ```
 
@@ -262,7 +262,7 @@ curl -X PUT 'http://localhost/articles/{id}'
 #### Response Header
 
 ```bash
-HTTP/1.1 201 OK
+HTTP/1.1 201 Created
 Location: http://localhost:8080/articles/{id}
 ```
 
