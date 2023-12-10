@@ -5,11 +5,11 @@
 | **분류** | **Method** | **API 명** | **설명** |
 | --- | --- | --- | --- |
 | 게시글 조회 API | GET | /articles | 게시글 전체 조회 |
-| GET | /articles/{id} | 게시글 단건 조회 |
+|| GET | /articles/{id} | 게시글 단건 조회 |
 | 게시글 등록 API | POST | /article | 게시글 등록 |
 | 게시글 수정 API | PUT | /articles/{id} | 게시글 수정 |
 | 게시글 삭제 API | DELETE | /articles | 게시글 여러건 삭제 |
-| DELETE | /articles/{id} | 게시글 단건 삭제 |
+|| DELETE | /articles/{id} | 게시글 단건 삭제 |
 
 <br>
 
